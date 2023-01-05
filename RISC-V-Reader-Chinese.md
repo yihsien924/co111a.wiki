@@ -10,3 +10,10 @@ RISC-V是個免費開源的指令集架構，有跟ARM對抗的潛力，RISC指�
 ***
 # 心得
 在閱讀這本書的時候一開始連RISC是什麼都不太清楚，最後不但能夠知道它的功能甚至還有它的歷史以及意義。為了能夠理解書裡指令集的應用，特地去查了很多公司旗下的產品規格，像沁恒的CH32V103系列規格上寫使用RM32IMAC指令集，即可知道這個處理器不支持浮點運算，像圖像識別領域的嘉楠科技的K210用的就是兩個64位的RV64IMAFDC。雖然RISC-V要成功替代ARM還有一段很長的路要走，但它的潛力卻不容小覷。
+
+***
+參考資料
+
+[RISC-V手冊](http://riscvbook.com/chinese/RISC-V-Reader-Chinese-v2p1.pdf)
+
+老師:https://github.com/riscv2os/riscv2os/wiki/riscvOverview
