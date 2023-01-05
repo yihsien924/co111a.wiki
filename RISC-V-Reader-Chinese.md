@@ -16,4 +16,4 @@ RISC-V是個免費開源的指令集架構，有跟ARM對抗的潛力，RISC指�
 
 [RISC-V手冊](http://riscvbook.com/chinese/RISC-V-Reader-Chinese-v2p1.pdf)
 
-[https://github.com/riscv2os/riscv2os/wiki/riscvOverview](RISC-V 處理器簡介)
+[RISC-V 處理器簡介](https://github.com/riscv2os/riscv2os/wiki/riscvOverview)
